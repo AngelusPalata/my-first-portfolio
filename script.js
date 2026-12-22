@@ -68,10 +68,10 @@ if (langToggle) {
     langToggle.addEventListener("click", function(){
         if (currentLang === "en") {
             currentLang = "fr";
-            langToggle.textContent = "🇬🇧 EN";
+            langToggle.textContent = "\u{1F1EC}\u{1F1E7} EN";
         } else {
             currentLang = "en";
-            langToggle.textContent = "🇫🇷 FR";
+            langToggle.textContent = "\u{1F1EB}\u{1F1F7} FR";
         }
 
         let translatableElements = document.querySelectorAll("[data-en]");
