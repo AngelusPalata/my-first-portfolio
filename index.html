@@ -3,6 +3,7 @@
 <head>
 <title>My first Website.</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/styles.css">
 <style>
     body{
      background-color: #e6f7ff;
@@ -57,20 +58,26 @@
     }
     .welcome{
         color: #007BFF;
-        font-size: 36px;
+        font-size: clamp(20px, 2.4vw, 30px);
         font-weight: bold;
         margin-bottom: 5px;
         text-transform: uppercase;
-        text-align:center;
+        text-align: center;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
     .card {
     background-color:white;
-    padding: 60px;
+    padding: 40px 30px;
     border-radius: 15px;
     margin: 40px auto;
     border: none;
     box-shadow: 0px 10px 35px rgba(255, 45, 45, 0.45);
-    width: 80%;
+    width: min(75%, 760px);
     max-width: 900px;
     transition: 0.3s;
 }
@@ -81,15 +88,19 @@
     .hero{
         display:flex;
         align-items:center;
-        gap: 40px;
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
      }
      .intro{
-        text-align: left;
-        flex:1;
-        min-width:450px;
+         text-align: left;
+         flex: 1 1 280px;
+         min-width: 0;
+         max-width: 340px;
      }
      .intro p{
-        max-width:500px;
+         max-width: 100%;
+         margin: 16px 0;
      }
         .button{
             background-color: #007BFF;
@@ -137,16 +148,20 @@
             color:white;
         }
        .hero img{ 
-            width: 350px;
-            height: 400px;
+           width: 220px;
+           height: 250px;
             object-fit: cover;
             border-radius:50%;
             border: 5px solid #007BFF;
             box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
-            margin-bottom: 20px;
+            margin-bottom: 0;
 
         }
         @media (max-width:768px){
+            .card {
+                width: min(90%, 680px);
+                padding: 30px 20px;
+            }
             .hero{
                 flex-direction:column;
             }
@@ -164,6 +179,7 @@
             }
             .intro{
                 min-width:unset;
+                max-width: 100%;
                 text-align: center;
             }
             h1{
@@ -231,7 +247,6 @@
      <div class="intro scroll-fade">
      <p class="welcome" id="welcome-text" data-en="welcome" data-fr="bienvenue">welcome</p>
  
-<h1>Angelus palata </h1>
 <h2 id="tagline" data-en="Future software Engineer / Web Developer" data-fr="Futur ingénieur logiciel / Développeur web">Future software Engineer / Web Developer</h2>
 <p id="intro-text" data-en="I am Angelus Palata, a student passionate about web development and software engineering. This website is the beginning of my programming journey, where I will share my projects, learn new skills, and continue growing as a future software engineer." data-fr="Je suis Angelus Palata, un étudiant passionné par le développement web et le génie logiciel. Ce site web est le début de mon parcours en programmation, où je partagerai mes projets, apprendrai de nouvelles compétences et continuerai à grandir en tant que futur ingénieur logiciel.">I am Angelus Palata, a student passionate about web development and software engineering. 
 This website is the beginning of my programming journey, where I will share my projects, 

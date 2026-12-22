@@ -7,6 +7,10 @@ if (welcomeText) {
     let index = 0;
 
     welcomeText.textContent = "";
+    welcomeText.style.width = "100%";
+    welcomeText.style.maxWidth = "100%";
+    welcomeText.style.whiteSpace = "normal";
+    welcomeText.style.overflowWrap = "anywhere";
 
     function typeEffect(){
         if(index < message.length){
@@ -18,7 +22,7 @@ if (welcomeText) {
         }
     }
 
-    let typingTimer = setInterval(typeEffect,150);
+    let typingTimer = setInterval(typeEffect, 130);
 }
 
 let logo = document.getElementById("logo");
@@ -139,7 +143,3 @@ const observer = new IntersectionObserver(function(entries) {
 scrollElements.forEach(function(element) {
     observer.observe(element);
 });
-fetch("http://localhost:3000/visit")
-    .catch(function(error) {
-        console.log("Visitor counter not reachable:", error);
-    });
